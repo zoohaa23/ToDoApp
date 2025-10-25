@@ -6,7 +6,7 @@ export default function ProfileScreen() {
   const [notifications, setNotifications] = useState(true);
 
   const handleHelpSupport = () => {
-    Alert.alert("Help & Support", "Contact: support@example.com", [{ text: "OK" }]);
+    Alert.alert("Zoha Imran ", [{ text: "OK" }]);
   };
 
   return (
@@ -24,8 +24,8 @@ export default function ProfileScreen() {
       </View>
 
       <TouchableOpacity style={styles.optionRow} onPress={handleHelpSupport}>
-        <Text style={[styles.optionText, isDarkMode && styles.darkText]}>Help & Support</Text>
-        <Text style={[styles.optionText, isDarkMode && styles.darkText]}>❓</Text>
+        <Text style={[styles.optionText, isDarkMode && styles.darkText]}>Developed By</Text>
+        <Text style={[styles.optionText, isDarkMode && styles.darkText]}></Text>
       </TouchableOpacity>
     </View>
   );
@@ -34,7 +34,7 @@ export default function ProfileScreen() {
 const styles = StyleSheet.create({
   container: { flex:1, padding:20, backgroundColor:'#fff' },
   darkContainer: { backgroundColor:'#121212' },
-  heading: { fontSize:26, fontWeight:'bold', marginBottom:30, textAlign:'center', color:'#007AFF' },
+  heading: { fontSize:26, fontWeight:'bold', marginBottom:30, margin:25, textAlign:'center', color:'#007AFF' },
   darkText: { color:'#fff' },
   optionRow: { flexDirection:'row', justifyContent:'space-between', alignItems:'center', paddingVertical:15, borderBottomWidth:0.5, borderColor:'gray' },
   optionText: { fontSize:18 },

@@ -65,7 +65,7 @@ export default function HabitsScreen() {
 
 const styles = StyleSheet.create({
   container: { flex:1, padding:20, backgroundColor:'#fff' },
-  heading: { fontSize:26, fontWeight:'bold', marginBottom:10, textAlign:'center', color:'#007AFF' },
+  heading: { fontSize:26, fontWeight:'bold', marginBottom:10,margin:25, textAlign:'center', color:'#007AFF' },
   subheading: { fontSize:20, marginTop:15, marginBottom:10 },
   row: { flexDirection:'row', justifyContent:'space-between', alignItems:'center', padding:15, marginBottom:10, backgroundColor:'#f8f8f8', borderRadius:8 },
   text: { fontSize:18 },
